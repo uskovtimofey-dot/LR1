@@ -57,7 +57,7 @@ public class Main {
             }
         }
         else{
-            System.out.print("Неверный формат данных");
+            System.out.print("Неверный формат данных ddddd");
         }
     }
 }
